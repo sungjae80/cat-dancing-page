@@ -1,0 +1,59 @@
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 280px;
+  height: 320px;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 60%, rgba(255,159,67,0.15) 0%, transparent 70%);
+  animation: bgPulse 2s ease-in-out infinite;
+}
+
+.particleContainer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  bottom: 60%;
+  font-size: 1.4rem;
+  animation: noteFloat 1.2s ease-out forwards;
+}
+
+.cat {
+  position: relative;
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+  cursor: pointer;
+  user-select: none;
+  z-index: 2;
+}
+
+.shadow {
+  width: 120px;
+  height: 18px;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.35) 0%, transparent 70%);
+  border-radius: 50%;
+  margin-top: -8px;
+}
+
+@media (max-width: 480px) {
+  .stage {
+    width: 220px;
+    height: 260px;
+  }
+  .cat {
+    width: 140px;
+  }
+}
